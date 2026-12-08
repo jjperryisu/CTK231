@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://use.typekit.net/bdu5ybl.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   
-  <!-- Fancybox & Carousel CSS CDN -->
+ 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.css" />
   
@@ -18,17 +18,21 @@
 <body>
   <div id="wrapper">
     
-    <!-- Top Header Bar -->
+   
+  <!-- Top Header Bar -->
     <header>
-      <h1>Joshua's Art Website!</h1>
-      <a class="bi bi-person-circle" href="https://canvas.illinoisstate.edu/profile" target="_blank"> About Me</a>
+      <h1><a href="finalproject-1.html">Joshua's Art Website!</a></h1>
+      <nav class="header-nav">
+        <a class="bi bi-house-door-fill" href="finalproject-1.html"> Home</a>
+        <a class="bi bi-person-circle" href="https://canvas.illinoisstate.edu/profile" target="_blank"> About Me</a>
+      </nav>
     </header>
 
     <main>
-      <!-- Column 1: Web Design Carousel -->
+      <!-- Column 1: Web Design Carousel-->
       <section class="column col-red">
-        <h2 class="col-title"> Web Design<i class="bi bi-brush"></i></h2>
-        <h3 class="col-course">CTK 231</h3>
+        <h2 class="col-title"><a href="finalproject-5.html">&nbsp; Web Design<i class="bi bi-brush"></i></a></h2>
+        <h3 class="col-course"><a href="finalproject-5.html">CTK 231</a></h3>
 
         <div class="carousel-wrapper">
           <div class="f-carousel category-carousel" id="webDesignCarousel">
@@ -62,7 +66,7 @@
         </div>
       </section>
 
-      <!-- Column 2: Videos Carousel (Clickable Poster Cards) -->
+      <!-- Column 2: Videos Carousel -->
       <section class="column col-blue">
         <h2 class="col-title"><a href="finalproject-2.html">&nbsp; Videos<i class="bi bi-camera-video"></i></a></h2>
         <h3 class="col-course"><a href="finalproject-2.html">CTK 330</a></h3>
@@ -104,7 +108,7 @@
         </div>
       </section>
 
-      <!-- Column 3: Music Carousel (Links to finalproject-3.html) -->
+      <!-- Column 3: Music Carousel -->
       <section class="column col-green">
         <h2 class="col-title"><a href="finalproject-3.html">&nbsp; Music<i class="bi bi-music-note-beamed"></i></a></h2>
         <h3 class="col-course"><a href="finalproject-3.html">CTK 341</a></h3>
@@ -114,11 +118,11 @@
             <div class="f-carousel__slide">
               <article class="project-card">
                 <h4>2-track song</h4>
-                <audio controls style="width: 100%; display: block; margin-bottom: 8px;">
-                  <source src="mixing-2-track.wav" type="audio/wav">
+                <audio controls class="music-card-audio">
+                  <source src="mixing a 2-track song[60sec] copy.wav" type="audio/wav">
                 </audio>
                 <a href="2-track.png" data-fancybox="music-gallery" data-caption="Logic Pro 2-Track Session">
-                  <img src="2-track.png" alt="2-track song DAW session" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 6px;">
+                  <img src="2-track.png" alt="2-track song DAW session" class="music-card-img">
                 </a>
               </article>
             </div>
@@ -126,11 +130,11 @@
             <div class="f-carousel__slide">
               <article class="project-card">
                 <h4>4-track song</h4>
-                <audio controls style="width: 100%; display: block; margin-bottom: 8px;">
-                  <source src="mixing-4-track.wav" type="audio/wav">
+                <audio controls class="music-card-audio">
+                  <source src="mixing 4-track song copy.wav" type="audio/wav">
                 </audio>
                 <a href="4-track.png" data-fancybox="music-gallery" data-caption="Logic Pro 4-Track Session">
-                  <img src="4-track.png" alt="4-track song DAW session" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 6px;">
+                  <img src="4-track.png" alt="4-track song DAW session" class="music-card-img">
                 </a>
               </article>
             </div>
@@ -138,11 +142,11 @@
             <div class="f-carousel__slide">
               <article class="project-card">
                 <h4>8-track song</h4>
-                <audio controls style="width: 100%; display: block; margin-bottom: 8px;">
-                  <source src="mixing-8-track.wav" type="audio/wav">
+                <audio controls class="music-card-audio">
+                  <source src="mixing 8-track song copy.wav" type="audio/wav">
                 </audio>
                 <a href="8-track.png" data-fancybox="music-gallery" data-caption="Logic Pro 8-Track Multitrack Session">
-                  <img src="8-track.png" alt="8-track song DAW session" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 6px;">
+                  <img src="8-track.png" alt="8-track song DAW session" class="music-card-img">
                 </a>
               </article>
             </div>
@@ -152,8 +156,8 @@
 
       <!-- Column 4: Drawings Carousel -->
       <section class="column col-yellow">
-        <h2 class="col-title">&nbsp; Drawings<i class="bi bi-pencil-square"></i></h2>
-        <h3 class="col-course">ART 104</h3>
+        <h2 class="col-title"><a href="finalproject-4.html">&nbsp; Drawings<i class="bi bi-pencil-square"></i></a></h2>
+        <h3 class="col-course"><a href="finalproject-4.html">ART 104</a></h3>
 
         <div class="carousel-wrapper">
           <div class="f-carousel category-carousel" id="drawingsCarousel">
@@ -198,7 +202,7 @@
 
   </div>
 
-  <!-- Fancybox & Carousel Scripts -->
+ 
   <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.umd.js"></script>
   <script>

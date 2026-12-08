@@ -19,9 +19,6 @@ body {
   gap: 20px;
 }
 
-/* =========================================
-   HEADER (SHARED ACROSS PAGES)
-   ========================================= */
 header {
   background-color: #00c4cc;
   display: flex;
@@ -33,6 +30,12 @@ header {
   box-shadow: 10px 10px 10px #00c4cc;
   text-shadow: 2px 2px 2px white;
   font-family: "Knewave", system-ui;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
 }
 
 header a {
@@ -62,9 +65,6 @@ header h1 a {
   color: inherit;
 }
 
-/* =========================================
-   HOMEPAGE 4-COLUMN GRID (finalproject-1.html)
-   ========================================= */
 main {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -78,7 +78,7 @@ main {
   min-width: 0;
 }
 
-/* Column Header Banners */
+
 .col-title {
   margin: 0;
   padding: 12px 6px;
@@ -147,7 +147,7 @@ main {
   width: 100%;
 }
 
-/* Carousel Outer Wrapper */
+
 .carousel-wrapper {
   width: 100%;
   min-width: 0;
@@ -165,7 +165,7 @@ main {
   justify-content: center;
 }
 
-/* Nav Button Styling */
+
 .category-carousel .f-button {
   background: rgba(0, 0, 0, 0.7);
   color: #ffffff;
@@ -195,12 +195,12 @@ main {
   color: #000;
 }
 
-/* Pagination Dots */
+
 .category-carousel .f-carousel__dots {
   margin-top: 8px;
 }
 
-/* Project Card Inside Slides */
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -237,7 +237,19 @@ main {
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
 }
 
-/* Video Thumbnail Card with Play Badge Overlay */
+
+.music-card-audio {
+  width: 100%;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.project-card img.music-card-img {
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+}
+
+
 .video-thumbnail-card {
   position: relative;
   display: block;
@@ -274,9 +286,7 @@ main {
   transform: translate(-50%, -50%) scale(1.15);
 }
 
-/* =========================================
-   SUBPAGE 2-COLUMN DETAIL GRID (finalproject-2.html)
-   ========================================= */
+
 main.detail-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -291,12 +301,20 @@ main.detail-grid {
   border-bottom-right-radius: 12px;
 }
 
+.banner-red {
+  background-color: #ff3838;
+}
+
 .banner-blue {
   background-color: #0088ff;
 }
 
 .banner-green {
   background-color: #2ed573;
+}
+
+.banner-yellow {
+  background-color: #ffc048;
 }
 
 .detail-banner h2 {
@@ -310,6 +328,12 @@ main.detail-grid {
 
 .detail-media {
   width: 100%;
+}
+
+.detail-thumb {
+  display: block;
+  width: 100%;
+  cursor: zoom-in;
 }
 
 .detail-thumb img {
@@ -343,22 +367,22 @@ main.detail-grid {
   line-height: 1.4;
 }
 
-/* =========================================
-   SUBPAGE 3-COLUMN STAGGERED GRID (finalproject-3.html)
-   ========================================= */
-main.music-showcase {
+main.music-showcase,
+main.staggered-showcase {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
 }
 
-.music-course-banner {
+.music-course-banner,
+.course-center-banner {
   min-width: 340px;
   padding: 14px 36px;
 }
 
-.music-columns {
+.music-columns,
+.staggered-columns {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   column-gap: 32px;
@@ -366,7 +390,8 @@ main.music-showcase {
   width: 100%;
 }
 
-.music-column {
+.music-column,
+.staggered-column {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -374,12 +399,14 @@ main.music-showcase {
   min-width: 0;
 }
 
-/* Stagger the middle column down to match the mockup */
-.music-column-center {
+
+.music-column-center,
+.staggered-column-center {
   margin-top: 130px;
 }
 
-.music-column h3 {
+.music-column h3,
+.staggered-column h3 {
   margin: 0;
   font-family: "Knewave", system-ui;
   font-size: 32px;
@@ -388,13 +415,15 @@ main.music-showcase {
   color: #000000;
 }
 
-.music-session-link {
+.music-session-link,
+.staggered-media-link {
   display: block;
   width: 100%;
   cursor: zoom-in;
 }
 
-.music-session-link img {
+.music-session-link img,
+.staggered-media-link img {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
@@ -403,17 +432,20 @@ main.music-showcase {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.music-session-link:hover img {
+.music-session-link:hover img,
+.staggered-media-link:hover img {
   transform: scale(1.03);
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
 }
 
-.music-column audio {
+.music-column audio,
+.staggered-column audio {
   width: 100%;
   display: block;
 }
 
-.music-text-box {
+.music-text-box,
+.staggered-text-box {
   background-color: #000000;
   color: #ffffff;
   padding: 24px 26px;
@@ -421,16 +453,15 @@ main.music-showcase {
   border-radius: 24px;
 }
 
-.music-text-box p {
+.music-text-box p,
+.staggered-text-box p {
   margin: 0;
   font-family: "adobe-jenson-pro", serif;
   font-size: 20px;
   line-height: 1.4;
 }
 
-/* =========================================
-   FOOTER (SHARED ACROSS PAGES)
-   ========================================= */
+
 footer {
   text-decoration: none;
   background-color: #00c4cc;

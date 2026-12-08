@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CTK 231 - Web Design | Joshua's Art Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.typekit.net/bdu5ybl.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+ 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+  
+  <link href="finalproject.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+  <div id="wrapper">
+    
+    <!-- Top Header Bar -->
+    <header>
+      <h1><a href="finalproject-1.html">Joshua's Art Website!</a></h1>
+      <nav class="header-nav">
+        <a class="bi bi-house-door-fill" href="finalproject-1.html"> Home</a>
+        <a class="bi bi-person-circle" href="https://canvas.illinoisstate.edu/profile" target="_blank"> About Me</a>
+      </nav>
+    </header>
+
+    <!-- Main Web Design 2-Column Detail Grid -->
+    <main class="detail-grid">
+      
+      <!-- Top Row Banners -->
+      <div class="detail-banner banner-red">
+        <h2>CTK 231 - Web Design</h2>
+      </div>
+      <div class="detail-banner banner-red">
+        <h2>Context and Info</h2>
+      </div>
+
+      <!-- Row 1: Basic CSS -->
+      <div class="detail-media">
+        <a href="basic-css.png" data-fancybox="web-design-detail-gallery" data-caption="Basic CSS" class="detail-thumb">
+          <img src="basic-css.png" alt="Basic CSS assignment screenshot">
+        </a>
+      </div>
+      <div class="detail-text-box">
+        <p>For the basic CSS assignment, I learned how, outside of HTML being used for a webpage, how to use CSS to help style a website to more of my personal preferences outside of the original options. This was done through things like fonts of text or background colors working in hand with HTML to become more complete.</p>
+      </div>
+
+      <!-- Row 2: Advanced CSS -->
+      <div class="detail-media">
+        <a href="advanced-css.png" data-fancybox="web-design-detail-gallery" data-caption="Advanced CSS" class="detail-thumb">
+          <img src="advanced-css.png" alt="Advanced CSS assignment screenshot">
+        </a>
+      </div>
+      <div class="detail-text-box">
+        <p>For the advanced CSS assignment, I used the main points I had learned from basic CSS and elevated them to another level with more variables that I did not have to previously consider. Some of these things were concepts like borders, margins, and grid templates to better organize information to be aesthetically pleasing.</p>
+      </div>
+
+      <!-- Row 3: Midterm -->
+      <div class="detail-media">
+        <a href="midterm.png" data-fancybox="web-design-detail-gallery" data-caption="Midterm Assignment" class="detail-thumb">
+          <img src="midterm.png" alt="Midterm assignment screenshot">
+        </a>
+      </div>
+      <div class="detail-text-box">
+        <p>For the midterm assignment, I had gathered everything that I had learned from my previous assignments to this new situation. With a lot of trial and error, I eventually got to what you see in this image as the final result, which I turned in to Canvas.</p>
+      </div>
+
+    </main>
+
+    <!-- Bottom Footer Bar -->
+    <footer>
+      <span>&copy; 2026 Joshua Perry</span>
+      <a class="bi bi-envelope" href="mailto:jperry7@ilstu.edu" target="_blank"></a>
+      <a class="bi bi-youtube" href="http://www.youtube.com/@jjperry2026" target="_blank"></a>
+    </footer>
+
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script>
+    Fancybox.bind("[data-fancybox]", {
+      wheel: "slide",
+      Images: {
+        zoom: true
+      }
+    });
+  </script>
+</body>
+</html>
